@@ -1,5 +1,5 @@
 
-![image](https://github.com/IrrigationProtocol/irrigation-contracts-diamond/assets/1320023/4bca081e-a57c-4da2-ae58-7bd1b5a80403 "irrgation-header" {width=50% height=50%})
+<img src="https://github.com/IrrigationProtocol/irrigation-contracts-diamond/assets/1320023/4bca081e-a57c-4da2-ae58-7bd1b5a80403" width=50%>
 
 # Welcome to the irrigation-contracts-diamond wiki!
 
